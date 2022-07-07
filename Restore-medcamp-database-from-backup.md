@@ -15,4 +15,4 @@
 - Note that it can take several minutes to complete the restore, depending on the size of the database.
 - Be patient. DO NOT LEAVE THE PAGE. If you do so, the restore will be incomplete.
 - when the restore is complete, it will show the number of queries executed:
-![](https://github.com/Asrosoft/MedCamp-server/assets/restore%-complete.png)
+![](https://github.com/Asrosoft/MedCamp-server/assets/restore-complete.png)
